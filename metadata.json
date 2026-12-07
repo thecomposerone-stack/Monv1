@@ -1,0 +1,8 @@
+{
+  "name": "Adaptive Candle Prediction Engine",
+  "description": "Real-time 1H Spot and Futures multi-horizon (H1-H10) online forecasting engine with strict look-ahead audit, SQLite immutability, FTRL/regression online learning, drift monitoring, and Champion/Challenger statistical gating.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
